@@ -9,5 +9,5 @@ Here you can read about EntityMetadataAPI usage.
 ### Wiki pages
 - [**DataWatcher usage**](https://iltotore.github.io/EntityMetadataAPI/datawatcher)
 - [**DataWatcherEntry**](https://iltotore.github.io/EntityMetadataAPI/datawatcher-entry)
-- [**NBT usage**](https://iltotore.github.io/EntityMetadataAPI/nbt)
+- [**NBT usage**](https://github.com/Iltotore/EntityMetadataAPI/wiki/NBT)
 
