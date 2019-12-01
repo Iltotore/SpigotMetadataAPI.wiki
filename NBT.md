@@ -1,8 +1,6 @@
-
-# NBT
 NBT (Named Binary Tag) is a data format originally created by Markuss Person for Minecraft. This format can be extremely compact and usefull for storage.
 
-## Different types of NBT Tags
+# Different types of NBT Tags
 | ID | Name | Description |
 |--|--|--|
 | 0 | End | Used to mark de end of a (https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTTagCompound.html) |
@@ -18,7 +16,7 @@ NBT (Named Binary Tag) is a data format originally created by Markuss Person for
 | 10 | Compound | Represent a list of named NBT Tags. It can be compared to a Map. Note all NBT files represent a NBTTagCompound |
 | 11 | Int Array | Store an array of signed integers. Prefixed by a signed int representing its length. In this API the array become a List
 
-## Edit entities's NBT
+# Edit entities's NBT
 Firstly, you need to get the entity's [NBTTagCompound](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTTagCompound.html) by using [MetadataUtil#getNBTTag(Entity)](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/MetadataUtil.html#getNBTTag-org.bukkit.entity.Entity-).
 ```java
 NBTManager nbtManager = EntityMetadataAPI.getAPI().getNBTManager();
@@ -36,13 +34,13 @@ metadataUtil.setNBTTag(entity, nbtTag);
 ```
 Done !
 
-## I/O
+# I/O
 Since 2.0, there is an I/O support for NBT Tags.
 With GZIP, data become extremely lightweight. This storing way can be used to store a lot of data or to send data.
 
-### Reading DAT files
+## Reading DAT files
 You can read .dat files by using [NBTInputStream](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTInputStream.html). It works as a normal [DataInputStream](https://docs.oracle.com/javase/8/docs/api/java/io/DataInputStream.html) with new methods like readTag() or readNamedTag(). readTag() return a [NBTBase](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTBase.html) and readNamedTag() a NamedNBT.
 Note: Minecraft vanilla nbt files contain only a [NBTTagCompound](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTTagCompound.html) that contained all data and are often GZIPped.
 
-### Writing DAT files
+## Writing DAT files
 You can write in nbt files by using [NBTOuputStream](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTOutputStream.html). It add writeTag(NBTBase) and writeNamedTag(NamedNBT) methods.
