@@ -1,8 +1,3 @@
-## Pages
-### Miscellanous
+## Important pages
 - [**Javadoc**](https://iltotore.github.io/EntityMetadataAPI/javadoc/)
-
-### Wiki pages
-- [**DataWatcher usage**](https://iltotore.github.io/EntityMetadataAPI/datawatcher)
-- [**DataWatcherEntry**](https://iltotore.github.io/EntityMetadataAPI/datawatcher-entry)
-- [**NBT usage**](https://github.com/Iltotore/EntityMetadataAPI/wiki/NBT)
+- [**Readme**](https://github.com/Iltotore/EntityMetadataAPI/blob/master/README.md)
