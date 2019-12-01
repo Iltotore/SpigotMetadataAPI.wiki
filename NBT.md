@@ -35,3 +35,14 @@ Now, you need to update the entity's tags.
 metadataUtil.setNBTTag(entity, nbtTag);
 ```
 Done !
+
+## I/O
+Since 2.0, there is an I/O support for NBT Tags.
+With GZIP, data become extremely lightweight. This storing way can be used to store a lot of data or to send data.
+
+### Reading DAT files
+You can read .dat files by using [NBTInputStream](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTInputStream.html). It works as a normal [DataInputStream](https://docs.oracle.com/javase/8/docs/api/java/io/DataInputStream.html) with new methods like readTag() or readNamedTag(). readTag() return a [NBTBase](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTBase.html) and readNamedTag() a NamedNBT.
+Note: Minecraft vanilla nbt files contain only a [NBTTagCompound](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTTagCompound.html) that contained all data and are often GZIPped.
+
+### Writing DAT files
+You can write in nbt files by using [NBTOuputStream](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTOutputStream.html). It add writeTag(NBTBase) and writeNamedTag(NamedNBT) methods.
