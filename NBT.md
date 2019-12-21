@@ -3,7 +3,7 @@ NBT (Named Binary Tag) is a data format originally created by Markuss Person for
 # Different types of NBT Tags
 | ID | Name | Description |
 |--|--|--|
-| 0 | End | Used to mark de end of a (https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTTagCompound.html) |
+| 0 | End | Used to mark de end of a [NBTTagCompound](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/nbt/NBTTagCompound.html) |
 | 1 | Byte | Store a signed byte |
 | 2 | Short | Store a signed short |
 | 3 | Int | Store a signed int |
