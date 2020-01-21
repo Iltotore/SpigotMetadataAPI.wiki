@@ -26,7 +26,7 @@ DataWatcherObject<Vector, ?> dataObject = dataSerializer.index(6);
 Now you can use [DataWatcher#set(DataWatcherObject<F, T>, F)](https://iltotore.github.io/EntityMetadataAPI/javadoc/fr/il_totore/entitymetadata/api/datawatcher/DataWatcher.html#set-fr.il_totore.entitymetadata.api.datawatcher.DataWatcherObject-F-).
 ```java
 //Set the enderCrystal's beam to 0, 0, 0.
-dataWatcher.set(dataObject, new Vector(0, 0, 0);
+dataWatcher.set(dataObject, new Vector(0, 0, 0));
 ```
 
 # DataWatcherEntry
