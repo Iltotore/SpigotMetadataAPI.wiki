@@ -1,11 +1,11 @@
-# Welcome to the EntityMetadataAPI wiki!
+# Welcome to the SpigotMetadataAPI wiki!
 
-Here you can read about EntityMetadataAPI usage.
+Here you can read about SpigotMetadataAPI usage.
 
 ## Main wiki pages
-- [NBT](https://github.com/Iltotore/EntityMetadataAPI/wiki/NBT)
-- [DataWatcher](https://github.com/Iltotore/EntityMetadataAPI/wiki/DataWatcher)
+- [NBT](https://github.com/Iltotore/SpigotMetadataAPI/wiki/NBT)
+- [DataWatcher](https://github.com/Iltotore/SpigotMetadataAPI/wiki/DataWatcher)
 
 ## Other pages
-- [**Javadoc**](https://iltotore.github.io/EntityMetadataAPI/javadoc/)
-- [**Readme**](https://github.com/Iltotore/EntityMetadataAPI/blob/master/README.md)
+- [**Javadoc**](https://iltotore.github.io/SpigotMetadataAPI/javadoc/)
+- [**Readme**](https://github.com/Iltotore/SpigotMetadataAPI/blob/master/README.md)
