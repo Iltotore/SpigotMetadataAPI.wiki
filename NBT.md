@@ -30,7 +30,7 @@ nbtTag.setInt("Fire", 100); //Ignites the entity for 100 ticks (5 seconds)
 
 Now, you need to update the entity's tags.
 ```java
-metadataUtil.setNBTTag(entity, nbtTag);
+nbtManager.setNBTTag(entity, nbtTag);
 ```
 Done !
 
