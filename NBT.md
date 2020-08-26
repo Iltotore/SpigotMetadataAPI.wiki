@@ -17,7 +17,7 @@ NBT (Named Binary Tag) is a data format originally created by Markuss Person for
 | 11 | Int Array | Store an array of signed integers. Prefixed by a signed int representing its length. In this API the array become a List
 
 # Edit entities's NBT
-Firstly, you need to get the entity's [NBTTagCompound](https://iltotore.github.io/SpigotMetadataAPI/javadoc/fr/il_totore/spigotmetadata/api/nbt/NBTTagCompound.html) by using [MetadataUtil#getNBTTag(Entity)](https://iltotore.github.io/SpigotMetadataAPI/javadoc/fr/il_totore/spigotmetadata/api/MetadataUtil.html#getNBTTag-org.bukkit.entity.Entity-).
+Firstly, you need to get the entity's [NBTTagCompound](https://iltotore.github.io/SpigotMetadataAPI/javadoc/fr/il_totore/spigotmetadata/api/nbt/NBTTagCompound.html) by using [NBTManager#getNBTTag(Entity)](https://iltotore.github.io/SpigotMetadataAPI/javadoc/fr/il_totore/spigotmetadata/api/NBTManager.html#getNBTTag-org.bukkit.entity.Entity-).
 ```java
 NBTManager nbtManager = SpigotMetadataAPI.getAPI().getNBTManager();
 NBTTagCompound nbtTag = nbtManager.getNBTTag(entity);
